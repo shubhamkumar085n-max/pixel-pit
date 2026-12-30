@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixel Pit — Play Six Retro Arcade Games</title>
+<meta name="theme-color" content="#fff9ed">
+<meta name="description" content="Jump rooftops, fly between islands and face a friend in six free arcade games. Play with a keyboard or touchscreen.">
+<link rel="icon" href="pit.svg"><link rel="stylesheet" href="style.css">
+<link rel="preload" href="sky.webp" as="image">
+</head><body>
+<header><div class="wrap bar">
+<a href="#" id="logo" aria-label="Pixel Pit home"><img src="pit.svg" alt=""></a>
+<nav><button data-page="0">Arcade</button><button data-page="1">Favorites</button><button data-page="2">Records</button></nav>
+<button class="raised" id="random">Surprise me</button>
+</div></header>
+<main class="wrap">
+<section id="hero" aria-label="Featured games">
+<div class="art"></div><div class="shade"></div>
+<div class="copy"><div class="tag"></div><h1></h1><p></p><button class="raised play" id="featured">Play now</button></div>
+<div id="dots"></div><div id="next"></div>
+</section>
+<section class="library">
+<div class="tools"><h2></h2><div class="filters"><label class="search"><input type="search" id="query" placeholder="Search games" aria-label="Search games" autocomplete="off"></label><label class="select"><select id="genre" aria-label="Filter by genre"><option value="">All genres</option></select></label></div></div>
+<div id="cards"></div>
+</section>
+<footer>Pixel Pit <span>✦</span> Six original games</footer>
+</main>
+<dialog aria-labelledby="title">
+<div class="titlebar"><h3 id="title"></h3><div><button id="restart" aria-label="Restart game" title="Restart (R)"></button><button id="pause" aria-label="Pause"></button><button id="close" aria-label="Close game"></button></div></div>
+<div id="stage"><canvas width="800" height="450" aria-label="Game area"></canvas>
+<div id="overlay"><div class="intro"><small></small><h4></h4><p></p><button class="raised play" id="start"></button></div></div></div>
+<div id="pad"></div><div id="help"></div>
+</dialog>
+<script src="arcade.js"></script><script src="games.js"></script>
+</body></html>
